@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ილია ჭავჭავაძე</title>
+  <style>
+
+
+body{ margin: 0; font-family: "Noto Sans Georgian", sans-serif; background: linear-gradient(135deg, #50d2eb, #eef2f5); color: rgb(0, 0, 0); display: flex; flex-direction: column; align-items: center; text-align: center; }
+
+    /* Header */
+    header {
+      background: rgba(0, 0, 0, 0);
+      padding: 20px;
+      width: 100%;
+      border-radius: 0 0 20px 20px;
+      box-shadow: 0 4px 10px rgb(24, 179, 150);
+    }
+
+    h1 { font-size: 2.5rem; margin: 0; }
+    h3 { color:#05bfdc; margin-top:5px; }
+
+    /* Main content */
+    main {
+      max-width: 900px;
+      margin: 30px;
+      width: 90%;
+    }
+
+    section {
+      background: rgb(181, 213, 218);
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow:0 0 10px rgb(43, 86, 120);
+      margin-bottom: 30px;
+    }
+
+    section h2 { color:#010000ee; }
+
+    p { line-height: 1.6; }
+
+    /* Gallery */
+    .gallery {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 10px;
+    }
+
+    .gallery img {
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.919);
+    }
+
+    /* Aside */
+    aside {
+      background: Srgb(255, 255, 255);
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 700px;
+      margin-bottom: 30px;
+    }
+
+    blockquote {
+      font-style: italic;
+      color:#000303;
+      margin: 0;
+    }
+
+    /* Footer */
+    footer {
+      background: rgba(94, 114, 118, 0.908);
+      padding: 20px;
+      width: 100%;
+      color:#ccc;
+      border-radius:20px 20px 0 0;
+      text-align: left;
+    }
+
+    footer h2 { color:#58ecc7; margin-bottom: 10px; }
+    footer ul { margin: 0; padding-left: 20px; }
+    footer li { margin-bottom: 5px; }
+
+    @media (max-width: 700px) {
+      .gallery img { width: 90%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>ილია ჭავჭავაძე</h1>
+    <h3>(1837 – 1907)</h3>
+  </header>
+
+  <main>
+    <!-- ბიოგრაფია -->
+    <section id="biography">
+      <h2>ბიოგრაფია</h2>
+      <p>
+        <strong>ილია ჭავჭავაძე</strong> დაიბადა <span>1837 წლის 27 ოქტომბერს</span> სოფელ ყვარელში.  
+        იგი იყო ქართველი მწერალი, პოეტი, საზოგადო მოღვაწე და ეროვნული იდეოლოგიის ერთ-ერთი მთავარ ფიგურა.  
+        ილიამ უდიდესი წვლილი შეიტანა ქართული ენის, <strong>კულტურისა</strong> და განათლების განვითარებაში.  
+        თავისი მოღვაწეობით ის გახდა სიმბოლო <span>ეროვნული ერთიანობისა და თვითშეგნების</span>.
+      </p>
+      <p>
+      ილია იყო არა მხოლოდ <strong>მწერალი და პოეტი</strong>, არამედ <strong>პუბლიცისტი, იურისტი და საზოგადო მოღვაწე</strong>, 
+      რომელმაც საფუძველი ჩაუყარა საქართველოს ეროვნულ თვითშეგნებასა და მოქალაქეობრივ პასუხისმგებლობას.  
+      მისი მოღვაწეობა აერთიანებდა როგორც კულტურულ, ასევე პოლიტიკურ და საგანმანათლებლო ასპექტებს.
+    </p>
+ <p>
+      ილიამ დიდი წვლილი შეიტანა <strong>საგანმანათლებლო სისტემის განვითარებაში</strong> —  
+      მონაწილეობდა მრავალი სკოლის და საზოგადოების დაფუძნებაში, მათ შორის იყო „გლეხთა ბანკი“,  
+      რომლის მიზანი იყო სოფლის მოსახლეობის ეკონომიკური დახმარება.  
+      ასევე, იყო <strong>საქართველოს მწერალთა საზოგადოების</strong> ერთ-ერთი დამფუძნებელი და ხელმძღვანელი.
+    </section>
+
+    <!-- გალერეა -->
+    <section id="gallery">
+      <h2>გალერეა</h2>
+      <div class="gallery">
+        <img src="images/ilia1.jpg" alt="ილია ჭავჭავაძე ფოტო 1">
+        <img src="images/ilia2.jpg" alt="ილია ჭავჭავაძე ფოტო 2">
+      </div>
+    </section>
+
+    <!-- Aside -->
+    <aside>
+      <h2>ციტატა</h2>
+      <blockquote>
+        "ენა, მამული, სარწმუნოება – ეს არის ერთის ერის საფუძველი და სიმტკიცე."
+      </blockquote>
+    </aside>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <h2>მოსახელებული ნამუშევრები</h2>
+    <ul>
+      <li>საღამო სოფლად</li>
+      <li>გამზრდელი</li>
+      <li>სარჩობელაზედ</li>
+      <li>მრავალი პუბლიკაცია გაზეთ "ივერია"-ში</li>
+    </ul>
+  </footer>
+
+</body>
+</html>
